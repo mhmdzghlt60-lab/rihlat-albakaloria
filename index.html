@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090914">
+  <title>رحلة البكالوريا | رحلتك تبدأ هنا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">ر</span><span>رحلة <b>البكالوريا</b></span></a>
+    <div class="top-actions"><button class="btn btn-ghost" id="loginTop">تسجيل الدخول</button><button class="btn btn-gold" id="registerTop">ابدأ رحلتك</button></div>
+  </header>
+
+  <main>
+    <section class="hero" id="welcome">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> منصتك التعليمية المتكاملة</div>
+        <h1>كل خطوة بتقرّبك<br>من <span>حلمك.</span></h1>
+        <p>ابدأ رحلتك نحو التفوق مع الشرح، والتدريب، والاختبارات، ومتابعة مستواك في مكان واحد.</p>
+        <div class="hero-buttons"><button class="btn btn-gold btn-large" id="startBtn">ابدأ رحلتك الآن <span>←</span></button><button class="btn btn-outline btn-large" id="loginHero">عندي حساب بالفعل</button></div>
+        <div class="trust-row"><span>✦ شرح منظم</span><span>✦ اختبارات تفاعلية</span><span>✦ متابعة التقدم</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="book-card"><div class="book-top">رحلة البكالوريا</div><div class="book-symbol">✧</div><div class="book-title">مستقبلك<br><strong>يبدأ الآن</strong></div><div class="book-line"></div><div class="book-foot">LEARN • PRACTICE • ACHIEVE</div></div>
+        <div class="float-chip chip-one">✦ خطوة جديدة كل يوم</div><div class="float-chip chip-two">هدفك.. التفوق</div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="section-heading"><span class="eyebrow">كل ما تحتاجه في مكان واحد</span><h2>رحلتك.. بنظام أوضح</h2></div>
+      <div class="feature-grid">
+        <article class="feature"><span>▤</span><h3>المواد والمحاضرات</h3><p>نظّم مذاكرتك وتابع دروسك بسهولة.</p></article>
+        <article class="feature"><span>✎</span><h3>الاختبارات</h3><p>تدرّب على أسئلة متنوعة وتابع نتيجتك.</p></article>
+        <article class="feature"><span>◈</span><h3>متابعة التقدم</h3><p>تابع إنجازك واعرف الخطوة القادمة.</p></article>
+      </div>
+    </section>
+
+    <section class="auth-section hidden" id="authSection">
+      <div class="auth-card">
+        <button class="back-link" id="backHome">← العودة للرئيسية</button>
+        <div class="auth-logo">ر</div><h2 id="authTitle">أهلاً بعودتك</h2><p id="authSubtitle">سجّل دخولك وكمّل رحلتك.</p>
+        <form id="authForm">
+          <label id="nameLabel" class="hidden">الاسم بالكامل<input id="name" autocomplete="name" placeholder="اكتب اسمك"></label>
+          <label>البريد الإلكتروني<input id="email" type="email" autocomplete="email" required placeholder="name@example.com"></label>
+          <label>كلمة المرور<input id="password" type="password" autocomplete="current-password" required minlength="10" placeholder="10 أحرف على الأقل"></label>
+          <button class="btn btn-gold full" id="authSubmit">تسجيل الدخول</button>
+        </form>
+        <p class="switch-auth" id="switchAuth">ليس لديك حساب؟ <button id="switchBtn">أنشئ حسابًا</button></p>
+        <p class="notice" id="authMessage"></p>
+      </div>
+    </section>
+
+    <section class="dashboard hidden" id="dashboard">
+      <div class="dash-head"><div><span class="eyebrow">مساحتك التعليمية</span><h2 id="welcomeName">أهلاً بك</h2><p id="roleText">تابع رحلتك التعليمية من هنا.</p></div><button class="btn btn-outline" id="logoutBtn">تسجيل الخروج</button></div>
+      <div id="ownerPanel" class="hidden">
+        <h3 class="panel-title">لوحة تحكم المالك <span class="owner-badge">OWNER</span></h3>
+        <div class="stats-grid" id="statsGrid"><div class="stat"><small>الطلاب والمستخدمون</small><b>—</b></div><div class="stat"><small>المواد</small><b>—</b></div><div class="stat"><small>المحاضرات</small><b>—</b></div><div class="stat"><small>الاختبارات</small><b>—</b></div></div>
+        <div class="admin-grid">
+          <div class="panel"><h3>إضافة مشرف جديد</h3><form id="moderatorForm" class="stack-form">
+            <input id="modName" placeholder="اسم المشرف" required><input id="modEmail" type="email" placeholder="البريد الإلكتروني" required><input id="modPassword" type="password" minlength="12" placeholder="كلمة مرور مؤقتة (12 حرفًا على الأقل)" required>
+            <div class="permissions">
+              <label><input type="checkbox" value="manage_students"> إدارة الطلاب</label>
+              <label><input type="checkbox" value="manage_content"> إدارة المحتوى والمواد</label>
+              <label><input type="checkbox" value="manage_exams"> إدارة الاختبارات</label>
+              <label><input type="checkbox" value="view_results"> مشاهدة النتائج</label>
+              <label><input type="checkbox" value="send_notifications"> إرسال الإشعارات</label>
+            </div><button class="btn btn-gold">إنشاء حساب المشرف</button><p class="notice" id="modMessage"></p>
+          </form></div>
+          <div class="panel"><h3>إضافة مادة دراسية</h3><form id="subjectForm" class="stack-form"><input id="subjectTitle" placeholder="اسم المادة" required><textarea id="subjectDescription" placeholder="وصف مختصر للمادة"></textarea><button class="btn btn-gold">إضافة المادة</button><p class="notice" id="subjectMessage"></p></form></div>
+        </div>
+        <div class="panel table-panel"><h3>إدارة الحسابات</h3><div class="table-wrap"><table><thead><tr><th>الاسم</th><th>البريد</th><th>الدور</th><th>الحالة</th><th>إجراء</th></tr></thead><tbody id="usersTable"><tr><td colspan="5">جارٍ التحميل...</td></tr></tbody></table></div></div>
+        <div class="panel table-panel"><h3>سجل العمليات</h3><div id="auditList" class="audit-list">جارٍ التحميل...</div></div>
+      </div>
+      <div id="studentPanel" class="panel hidden"><h3>ابدأ من هنا</h3><p>تم إنشاء حسابك بنجاح. ستظهر المواد والمحاضرات والاختبارات التي تتيحها إدارة المنصة هنا.</p><div id="subjectList" class="subject-list"></div></div>
+      <div id="staffPanel" class="panel hidden"><h3>لوحة فريق المنصة</h3><p>مرحبًا بك. الصلاحيات المتاحة لحسابك يحددها مالك المنصة.</p><div id="staffPermissions" class="permission-pills"></div></div>
+    </section>
+  </main>
+  <footer><span>© رحلة البكالوريا</span><span>رحلتك تبدأ بالعلم.. وتكتمل بالإنجاز.</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

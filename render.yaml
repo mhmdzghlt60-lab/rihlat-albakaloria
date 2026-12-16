@@ -1,0 +1,27 @@
+databases:
+  - name: rihlat-bakaloria-db
+    databaseName: rihla
+    user: rihla_user
+    plan: basic-256mb
+
+services:
+  - type: web
+    name: rihlat-albakaloria
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: rihlat-bakaloria-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: OWNER_EMAIL
+        sync: false
+      - key: OWNER_PASSWORD
+        sync: false
