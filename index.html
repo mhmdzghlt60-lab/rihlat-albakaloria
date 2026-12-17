@@ -1,309 +1,163 @@
+```html
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>رحلة البكالوريا</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<!-- شريط التنقل -->
-<header class="navbar">
-    <a class="brand" href="#">
-        <span class="brand-logo">♛</span>
-        <span>
-            <strong>رحلة البكالوريا</strong>
-            <small>YOUR JOURNEY TO SUCCESS</small>
-        </span>
-    </a>
+<div class="sidebar" id="sidebar">
+    <div class="logo">
+        <div class="logo-icon">♛</div>
+        <h2>رحلة البكالوريا</h2>
+        <p>طريقك نحو القمة</p>
+    </div>
 
-    <nav class="nav-links">
-        <a href="#welcome">الرئيسية</a>
-        <a href="#features">مميزات المنصة</a>
+    <nav>
+        <button class="nav-link active" data-page="home">🏠 الرئيسية</button>
+        <button class="nav-link" data-page="books">📚 المكتبة التعليمية</button>
+        <button class="nav-link" data-page="exams">📝 الامتحانات</button>
+        <button class="nav-link" data-page="chat">💬 المحادثات</button>
+        <button class="nav-link" data-page="rooms">👥 غرف المذاكرة</button>
+        <button class="nav-link" data-page="timer">⏱️ تنظيم الوقت</button>
+        <button class="nav-link" data-page="points">🏆 الإنجازات والنقاط</button>
+        <button class="nav-link" data-page="profile">👤 الملف الشخصي</button>
     </nav>
 
-    <div class="nav-actions">
-        <button id="loginTop" class="btn-outline">تسجيل الدخول</button>
-        <button id="registerTop" class="btn-gold">ابدأ رحلتك</button>
+    <div class="sidebar-bottom">
+        <span>رحلة البكالوريا © 2027</span>
     </div>
-</header>
+</div>
 
-<!-- الرئيسية -->
-<section id="welcome" class="welcome-section">
-
-    <div class="hero-content">
-        <div class="eyebrow">
-            <span class="status-dot"></span>
-            المنصة التعليمية لطلاب تانية بكالوريا
+<div class="main">
+    <header class="topbar">
+        <button class="menu-btn" id="menuBtn">☰</button>
+        <div class="top-title">منصة رحلة البكالوريا</div>
+        <div class="user-box">
+            <span>⭐</span>
+            <span id="headerPoints">0 JP</span>
         </div>
+    </header>
 
-        <h1>
-            لا تكتفِ بالحلم،
-            <span>اصنع مستقبلك.</span>
-        </h1>
-
-        <p>
-            هنا تبدأ رحلتك نحو التفوق.
-            تعلم، اختبر نفسك، نظم وقتك، ونافس لتكون في القمة.
-            كل أدوات نجاحك أصبحت في مكان واحد.
-        </p>
-
-        <div class="hero-buttons">
-            <button id="startBtn" class="btn-gold btn-large">
-                ابدأ رحلتك الآن <span>←</span>
-            </button>
-
-            <button id="loginHero" class="btn-outline btn-large">
-                لدي حساب بالفعل
-            </button>
-        </div>
-
-        <div class="hero-trust">
-            <span>✦ مكتبة تعليمية</span>
-            <span>✦ اختبارات تفاعلية</span>
-            <span>✦ مجتمع طلابي</span>
-        </div>
-    </div>
-
-    <div class="hero-art">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-
-        <div class="hero-emblem">
-            <div class="emblem-crown">♛</div>
-            <div class="emblem-book">▱</div>
-            <div class="emblem-title">رحلة البكالوريا</div>
-            <div class="emblem-subtitle">EXCELLENCE STARTS HERE</div>
-            <div class="emblem-year">2027</div>
-        </div>
-
-        <div class="floating-card floating-top">
-            <span>🏆</span>
+    <section class="page active" id="home">
+        <div class="welcome">
             <div>
-                <strong>طريق التفوق</strong>
-                <small>ابدأ من اليوم</small>
+                <span class="small-title">أهلاً بك في عالم التفوق</span>
+                <h1>رحلتك نحو <span>القمة</span> تبدأ الآن</h1>
+                <p>نظم وقتك، اختبر معلوماتك، وحقق أحلامك.</p>
+                <button class="gold-btn" data-go="books">ابدأ رحلتك الآن ←</button>
+            </div>
+            <div class="welcome-icon">♛</div>
+        </div>
+
+        <h2 class="section-title">لوحة التحكم</h2>
+
+        <div class="stats">
+            <div class="stat-card">
+                <span>📚</span>
+                <p>الكتب المتاحة</p>
+                <h2>0</h2>
+            </div>
+            <div class="stat-card">
+                <span>📝</span>
+                <p>الامتحانات</p>
+                <h2>0</h2>
+            </div>
+            <div class="stat-card">
+                <span>⭐</span>
+                <p>نقاطك</p>
+                <h2 id="dashboardPoints">0 JP</h2>
+            </div>
+            <div class="stat-card">
+                <span>🏆</span>
+                <p>إنجازاتك</p>
+                <h2>0</h2>
             </div>
         </div>
 
-        <div class="floating-card floating-bottom">
-            <span>✦</span>
-            <div>
-                <strong>كن في القمة</strong>
-                <small>كل يوم خطوة للأمام</small>
+        <h2 class="section-title">أقسام المنصة</h2>
+
+        <div class="cards">
+            <div class="feature-card" data-go="books">
+                <span>📚</span>
+                <h3>المكتبة التعليمية</h3>
+                <p>جميع الكتب والملازم في مكان واحد.</p>
+            </div>
+            <div class="feature-card" data-go="exams">
+                <span>📝</span>
+                <h3>الامتحانات</h3>
+                <p>اختبر مستواك وتابع درجاتك.</p>
+            </div>
+            <div class="feature-card" data-go="chat">
+                <span>💬</span>
+                <h3>المحادثات</h3>
+                <p>تواصل مع زملائك في المنصة.</p>
+            </div>
+            <div class="feature-card" data-go="rooms">
+                <span>👥</span>
+                <h3>غرف المذاكرة</h3>
+                <p>ذاكر مع أصدقائك وحقق أهدافك.</p>
             </div>
         </div>
-    </div>
+    </section>
 
-    <div class="hero-bottom">
-        <span>01 — LEARN</span>
-        <span>02 — PRACTICE</span>
-        <span>03 — SUCCEED</span>
-    </div>
-</section>
-
-<!-- المميزات -->
-<section id="features" class="features-section">
-
-    <div class="section-heading">
-        <span class="section-tag">YOUR COMPLETE LEARNING SPACE</span>
-        <h2>كل أدوات نجاحك <span>في مكان واحد</span></h2>
-        <p>منظومة متكاملة ترافقك في كل خطوة من رحلتك الدراسية.</p>
-    </div>
-
-    <div class="features-grid">
-
-        <article class="feature-card">
-            <div class="feature-icon">▤</div>
-            <span class="feature-number">01</span>
-            <h3>المكتبة التعليمية</h3>
-            <p>الكتب والمذكرات والمحاضرات في مكتبة منظمة وسهلة الاستخدام.</p>
-        </article>
-
-        <article class="feature-card">
-            <div class="feature-icon">✎</div>
-            <span class="feature-number">02</span>
-            <h3>الاختبارات</h3>
-            <p>اختبارات تفاعلية تساعدك على قياس مستواك ومتابعة نتائجك.</p>
-        </article>
-
-        <article class="feature-card">
-            <div class="feature-icon">◎</div>
-            <span class="feature-number">03</span>
-            <h3>مجتمع الطلاب</h3>
-            <p>تواصل مع زملائك وشارك في مجموعات المذاكرة والنقاش.</p>
-        </article>
-
-        <article class="feature-card">
-            <div class="feature-icon">♛</div>
-            <span class="feature-number">04</span>
-            <h3>النقاط والمكافآت</h3>
-            <p>اجمع النقاط وحقق الإنجازات وتقدم في مستويات المنصة.</p>
-        </article>
-
-        <article class="feature-card">
-            <div class="feature-icon">◷</div>
-            <span class="feature-number">05</span>
-            <h3>تنظيم الوقت</h3>
-            <p>خطط ليومك وتابع مهامك وأنجز أهدافك الدراسية.</p>
-        </article>
-
-        <article class="feature-card">
-            <div class="feature-icon">✧</div>
-            <span class="feature-number">06</span>
-            <h3>مساحة المذاكرة</h3>
-            <p>مساحة تساعدك على التركيز والاستمرار في رحلتك.</p>
-        </article>
-
-    </div>
-</section>
-
-<!-- تسجيل الدخول -->
-<section id="authSection" class="auth-section hidden">
-    <div class="auth-card">
-
-        <button id="backHome" class="back-home">← العودة للرئيسية</button>
-
-        <div class="auth-logo">♛</div>
-
-        <span class="section-tag">WELCOME TO YOUR JOURNEY</span>
-
-        <h2 id="authTitle">أهلاً بعودتك</h2>
-        <p id="authSubtitle">سجّل دخولك وكمّل رحلتك.</p>
-
-        <form id="authForm">
-
-            <label id="nameLabel" class="hidden" for="name">الاسم بالكامل</label>
-            <input class="form-input hidden" id="name" type="text" placeholder="اكتب اسمك بالكامل">
-
-            <label for="email">البريد الإلكتروني</label>
-            <input class="form-input" id="email" type="email" placeholder="example@email.com" required>
-
-            <label for="password">كلمة المرور</label>
-            <input class="form-input" id="password" type="password" placeholder="أدخل كلمة المرور" required>
-
-            <button id="authSubmit" type="submit" class="btn-gold auth-submit">
-                تسجيل الدخول
-            </button>
-
-            <div id="authMessage" class="message-box"></div>
-        </form>
-
-        <div id="switchAuth" class="switch-auth">
-            ليس لديك حساب؟
-            <button id="switchBtn">أنشئ حسابًا</button>
+    <section class="page" id="books">
+        <h1 class="page-title">📚 المكتبة التعليمية</h1>
+        <p class="description">كل مصادر مذاكرتك في مكان واحد.</p>
+        <div class="cards">
+            <div class="feature-card"><span>📖</span><h3>التاريخ</h3><p>كتب وملازم التاريخ.</p></div>
+            <div class="feature-card"><span>⚛️</span><h3>الفيزياء</h3><p>المذكرات والشرح.</p></div>
+            <div class="feature-card"><span>🧪</span><h3>الكيمياء</h3><p>مصادر الكيمياء.</p></div>
+            <div class="feature-card"><span>📐</span><h3>الرياضيات</h3><p>مصادر الرياضيات.</p></div>
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- لوحة التحكم -->
-<section id="dashboard" class="dashboard-section hidden">
+    <section class="page" id="exams">
+        <h1 class="page-title">📝 الامتحانات</h1>
+        <p class="description">استعد للاختبارات وطور مستواك باستمرار.</p>
+        <div class="empty">سيتم عرض الامتحانات المتاحة هنا قريباً.</div>
+    </section>
 
-    <div class="dashboard-header">
-        <div>
-            <span class="section-tag">YOUR PERSONAL SPACE</span>
-            <h1 id="welcomeName">أهلاً بك</h1>
-            <p id="roleText">رحلة موفقة!</p>
+    <section class="page" id="chat">
+        <h1 class="page-title">💬 المحادثات</h1>
+        <p class="description">مساحة التواصل بين طلاب رحلة البكالوريا.</p>
+        <div class="empty">قسم المحادثات قيد التجهيز.</div>
+    </section>
+
+    <section class="page" id="rooms">
+        <h1 class="page-title">👥 غرف المذاكرة</h1>
+        <p class="description">اجعل المذاكرة تجربة جماعية ممتعة.</p>
+        <div class="empty">غرف المذاكرة قيد التجهيز.</div>
+    </section>
+
+    <section class="page" id="timer">
+        <h1 class="page-title">⏱️ تنظيم الوقت</h1>
+        <div class="timer-box">
+            <h2>جلسة التركيز</h2>
+            <div id="timerDisplay">25:00</div>
+            <button class="gold-btn" id="startTimer">ابدأ</button>
+            <button class="outline-btn" id="resetTimer">إعادة ضبط</button>
         </div>
+    </section>
 
-        <button id="logoutBtn" class="btn-outline">تسجيل الخروج</button>
-    </div>
+    <section class="page" id="points">
+        <h1 class="page-title">🏆 الإنجازات والنقاط</h1>
+        <div class="empty">ستظهر إنجازاتك ونقاطك هنا.</div>
+    </section>
 
-    <!-- لوحة المالك -->
-    <div id="ownerPanel" class="dashboard-panel hidden">
-        <h2>لوحة تحكم المالك</h2>
-        <div id="statsGrid" class="stats-grid"></div>
+    <section class="page" id="profile">
+        <h1 class="page-title">👤 الملف الشخصي</h1>
+        <div class="empty">بيانات حسابك الشخصي ستظهر هنا.</div>
+    </section>
 
-        <div class="admin-grid">
-            <div class="admin-card">
-                <h3>إدارة المستخدمين</h3>
-                <div class="table-wrapper">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>الاسم</th>
-                                <th>البريد</th>
-                                <th>الدور</th>
-                                <th>الحالة</th>
-                                <th>الإجراء</th>
-                            </tr>
-                        </thead>
-                        <tbody id="usersTable"></tbody>
-                    </table>
-                </div>
-            </div>
+    <footer>صنع بكل فخر ❤️ رحلة البكالوريا</footer>
+</div>
 
-            <div class="admin-card">
-                <h3>إنشاء مشرف جديد</h3>
-                <form id="moderatorForm">
-                    <input class="form-input" id="modName" placeholder="اسم المشرف" required>
-                    <input class="form-input" id="modEmail" type="email" placeholder="البريد الإلكتروني" required>
-                    <input class="form-input" id="modPassword" type="password" placeholder="كلمة المرور" required>
-
-                    <div class="permissions">
-                        <label><input type="checkbox" value="manage_students"> إدارة الطلاب</label>
-                        <label><input type="checkbox" value="manage_content"> إدارة المحتوى</label>
-                        <label><input type="checkbox" value="manage_exams"> إدارة الاختبارات</label>
-                        <label><input type="checkbox" value="view_results"> مشاهدة النتائج</label>
-                        <label><input type="checkbox" value="send_notifications"> إرسال الإشعارات</label>
-                    </div>
-
-                    <button class="btn-gold" type="submit">إنشاء المشرف</button>
-                    <p id="modMessage"></p>
-                </form>
-            </div>
-
-            <div class="admin-card">
-                <h3>إضافة مادة دراسية</h3>
-                <form id="subjectForm">
-                    <input class="form-input" id="subjectTitle" placeholder="اسم المادة" required>
-                    <textarea class="form-input" id="subjectDescription" placeholder="وصف المادة"></textarea>
-                    <button class="btn-gold" type="submit">إضافة المادة</button>
-                    <p id="subjectMessage"></p>
-                </form>
-            </div>
-
-            <div class="admin-card">
-                <h3>سجل العمليات</h3>
-                <div id="auditList"></div>
-            </div>
-        </div>
-    </div>
-
-    <!-- لوحة الطالب -->
-    <div id="studentPanel" class="dashboard-panel hidden">
-        <h2>مساحتك التعليمية</h2>
-        <p>أهلاً بك في رحلتك نحو التفوق.</p>
-
-        <div class="student-welcome-card">
-            <span>♛</span>
-            <div>
-                <h3>كل يوم خطوة نحو هدفك</h3>
-                <p>ابدأ مذاكرتك وحقق إنجازًا جديدًا اليوم.</p>
-            </div>
-        </div>
-
-        <h3>المواد الدراسية</h3>
-        <div id="subjectList" class="subject-list"></div>
-    </div>
-
-    <!-- لوحة المشرف -->
-    <div id="staffPanel" class="dashboard-panel hidden">
-        <h2>مساحة العمل والإشراف</h2>
-        <p>الصلاحيات المتاحة لحسابك:</p>
-        <div id="staffPermissions" class="permissions-list"></div>
-    </div>
-
-</section>
-
-<footer class="footer">
-    <div class="footer-brand">♛ رحلة البكالوريا</div>
-    <p>رحلتك نحو القمة تبدأ بخطوة.</p>
-    <small>جميع الحقوق محفوظة © 2027</small>
-</footer>
-
-<script src="/app.js"></script>
+<script src="script.js"></script>
 </body>
-  </html>
+</html>
+```
